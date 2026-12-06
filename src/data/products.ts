@@ -1,7 +1,7 @@
 import { IMG, type Localized } from './site';
 
 /**
- * 示范产品目录（示例数据，请替换为真实产品与参数）。
+ * 产品目录。
  * 新增产品：复制一段对象，改 slug / category / 文案即可，页面会自动生成。
  */
 

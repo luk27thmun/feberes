@@ -26,7 +26,6 @@ const en = {
   'common.talkWhatsapp': 'Chat on WhatsApp',
   'common.sendEmail': 'Send an email',
   'common.language': 'Language',
-  'common.demoNotice': 'Demo site — contents are sample data to be replaced.',
   'common.loading': 'Loading…',
   'common.empty': 'No products in this category yet.',
   'common.filter': 'Filter by category',
@@ -69,7 +68,7 @@ const en = {
   'form.messagePh': 'Tell us your target specification, quantity and destination port.',
   'form.submit': 'Send inquiry',
   'form.required': 'required',
-  'form.note': 'The form opens your email client with the content pre-filled. Replace it with Formspree or your own backend later.'
+  'form.note': 'Submitting opens your email client with your inquiry pre-filled — just press send.'
 };
 
 const zh: Record<keyof typeof en, string> = {
@@ -95,7 +94,6 @@ const zh: Record<keyof typeof en, string> = {
   'common.talkWhatsapp': 'WhatsApp 咨询',
   'common.sendEmail': '发送邮件',
   'common.language': '语言',
-  'common.demoNotice': '示范站点 — 内容为示例数据，待替换为真实资料。',
   'common.loading': '加载中…',
   'common.empty': '该分类下暂无产品。',
   'common.filter': '按分类筛选',
@@ -138,7 +136,7 @@ const zh: Record<keyof typeof en, string> = {
   'form.messagePh': '请填写目标规格、数量与目的港等信息。',
   'form.submit': '提交询盘',
   'form.required': '必填',
-  'form.note': '表单会调起邮件客户端并预填内容；后续可替换为 Formspree 或自有后端。'
+  'form.note': '提交后会调起您的邮件客户端并预填询盘内容，确认发送即可。'
 };
 
 export const ui = { en, zh };

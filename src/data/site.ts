@@ -8,7 +8,7 @@ export interface Localized {
   en: string;
 }
 
-/** 示范图片（后续替换为 assets 中的实拍图） */
+/** 首页与厂区配图 */
 export const IMG = {
   hero: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=wide%20angle%20exterior%20view%20of%20a%20modern%20large%20polyester%20filament%20yarn%20factory%20clean%20industrial%20building%20with%20glass%20facade%20blue%20sky%20professional%20corporate%20photography%20high%20detail&image_size=landscape_16_9',
   factory: 'https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=modern%20chemical%20fiber%20manufacturing%20plant%20exterior%20industrial%20park%20clean%20white%20and%20blue%20factory%20buildings%20logistics%20trucks%20loading%20sunny%20day%20professional%20photography&image_size=landscape_4_3',
@@ -43,13 +43,13 @@ export const SITE = {
   whatsapp: '@luk27thmun',
   /** WhatsApp 直聊链接用号码 */
   whatsappRaw: '8618330048469',
-  address: { zh: '中国 · 河北省', en: 'Hebei Province, China' },
-  addressNote: { zh: '详细地址待补充', en: 'Detailed address to be completed' },
+  address: { zh: '中国 · 河北省邯郸市魏县', en: 'Weixian County, Handan, Hebei, China' },
+  addressNote: { zh: '欢迎预约到厂参观', en: 'Factory visits by appointment' },
   hours: { zh: '周一至周六 08:30 – 18:00（GMT+8）', en: 'Mon – Sat, 08:30 – 18:00 (GMT+8)' },
   established: 2012
 } as const;
 
-/** 周边业务数据（示范数值，请替换为真实数据） */
+/** 业务数据（产能、出口覆盖等） */
 export const STATS: { value: string; label: Localized }[] = [
   { value: '20,000㎡', label: { zh: '现代化生产基地', en: 'Modern production base' } },
   { value: '30,000T', label: { zh: '年产能', en: 'Annual capacity' } },

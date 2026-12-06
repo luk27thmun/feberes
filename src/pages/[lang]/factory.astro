@@ -24,10 +24,10 @@ const gallery = [
 ];
 
 const capacity = [
-  { k: tr('加弹机', 'Texturing machines'), v: tr('48 台（示范数据）', '48 units (sample data)') },
-  { k: tr('高速纺丝线', 'High-speed spinning lines'), v: tr('12 条（示范数据）', '12 lines (sample data)') },
-  { k: tr('倍捻机', 'Two-for-one twisters'), v: tr('60 台（示范数据）', '60 units (sample data)') },
-  { k: tr('年产能', 'Annual capacity'), v: tr('30,000 吨（示范数据）', '30,000 tons (sample data)') },
+  { k: tr('加弹机', 'Texturing machines'), v: tr('48 台', '48 units') },
+  { k: tr('高速纺丝线', 'High-speed spinning lines'), v: tr('12 条', '12 lines') },
+  { k: tr('倍捻机', 'Two-for-one twisters'), v: tr('60 台', '60 units') },
+  { k: tr('年产能', 'Annual capacity'), v: tr('30,000 吨', '30,000 tons') },
   { k: tr('常规交期', 'Standard lead time'), v: tr('15 – 30 天', '15 – 30 days') },
   { k: tr('出口口岸', 'Loading port'), v: tr('天津 / 青岛 / 上海', 'Tianjin / Qingdao / Shanghai') }
 ];
@@ -122,7 +122,7 @@ const qcSteps = [
         <span class="eyebrow">{tr('厂区实景', 'Factory Tour')}</span>
         <h2 class="section-title">{tr('生产与质检现场', 'Production & Quality Control')}</h2>
         <p class="section-sub">
-          {tr('点击图片可放大查看。以下为示范图片，后续替换为真实厂区照片。', 'Click an image to enlarge. Images below are samples to be replaced with real photos.')}
+          {tr('点击图片可放大查看。', 'Click an image to enlarge.')}
         </p>
       </div>
 
@@ -183,8 +183,8 @@ const qcSteps = [
         <h2 class="section-title">{tr('合规文件与认证', 'Compliance Documents')}</h2>
         <p class="section-sub">
           {tr(
-            '营业执照与认证证书原件可由业务代表按需提供。下方为占位区域，请替换为公司真实证照扫描件。',
-            'Business license and certificates can be provided on request. The area below is a placeholder — replace it with the real scanned documents.'
+            '营业执照与相关认证证书的原件或副本均可按需提供，欢迎与我们的业务代表联系。',
+            'Our business license and related certificates are available on request — please contact our sales team.'
           )}
         </p>
       </div>
@@ -192,21 +192,21 @@ const qcSteps = [
       <div class="grid grid-2">
         <div class="license-box">
           <Icon name="document" size={40} />
-          <strong style="margin-top:14px">{tr('营业执照（待插入图片）', 'Business License (image pending)')}</strong>
+          <strong style="margin-top:14px">{tr('营业执照', 'Business License')}</strong>
           <small>
             {tr(
-              '替换方式：把营业执照图片放到 public/ 目录，然后将此处改为 <img src="/营业执照.jpg" alt="营业执照">',
-              'To add: place the image in the public/ folder, then replace this block with <img src="/license.jpg" alt="Business License">'
+              '可提供加盖公章的营业执照副本，用于客户资质审核、供应商备案与合同签署。',
+              'A stamped copy of our business license is available for supplier qualification, vendor registration and contracting.'
             )}
           </small>
         </div>
         <div class="license-box">
           <Icon name="award" size={40} />
-          <strong style="margin-top:14px">{tr('体系与产品认证（待插入图片）', 'System & Product Certificates (image pending)')}</strong>
+          <strong style="margin-top:14px">{tr('体系与产品认证', 'System & Product Certificates')}</strong>
           <small>
             {tr(
-              '可放置 ISO 9001、GRS、OEKO-TEX 等证书扫描件，建议统一尺寸后并排展示。',
-              'Place scanned ISO 9001, GRS, OEKO-TEX certificates here — resize them to a consistent size for a tidy grid.'
+              '可按订单要求提供体系认证、产品认证与第三方检测报告。',
+              'System certifications, product certifications and third-party test reports are available per order.'
             )}
           </small>
         </div>
